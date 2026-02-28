@@ -1,0 +1,17 @@
+h1{
+    background-color: #008000;
+    color: burlywood;
+    margin-top: 0px;
+    padding: 30px;
+}    
+h2{
+    background-color: #008000;
+    margin-top: 0px;
+    padding: 10px;
+}
+h4{
+    color: black
+}
+.box{
+    margin: 0px;
+}
